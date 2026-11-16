@@ -34,10 +34,7 @@ Communicates **entirely over your local network** via direct TCP connection to t
 | `V1.13F` (12/08/2026) | ❌ Not compatible | Exposes port 6668 open, but does not answer to Meian commands |
 
 > [!TIP]
-> General rule: if your firmware exposes port **8000** as open, it should work.
-
-> [!TIP]
-> If your firmware is **not compatible** with a direct local connection, you can still use this integration by pointing it at the IP address and port of the cloud server your panel is configured to use. These details can be found in the panel's settings in the iAlarm MK app. Configure the integration with that IP and port instead of the panel's local IP.
+> General rule: if your firmware exposes port **8000** as open, it should work. If your firmware is **not compatible** with a direct local connection, you can still use this integration by pointing it at the IP address and port of the cloud server your panel is configured to use. These details can be found in the panel's settings in the iAlarm MK app. Configure the integration with that IP and port instead of the panel's local IP.
 
 ## Installation 📦
 
