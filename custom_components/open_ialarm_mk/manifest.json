@@ -8,8 +8,8 @@
   "issue_tracker": "https://github.com/VoidElle/hass-open-ialarm-mk/issues",
   "loggers": ["open_ialarm_mk", "open_ialarm_mk_local_api"],
   "requirements": [
-    "open-ialarm-mk-local-api==1.0.4"
+    "open-ialarm-mk-local-api==1.0.5"
   ],
   "single_config_entry": false,
-  "version": "1.0.6"
+  "version": "1.0.7"
 }
